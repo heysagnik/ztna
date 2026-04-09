@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+/* Enable manual class-based dark mode switching */
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --animate-shake: shake 0.5s cubic-bezier(.36,.07,.19,.97) both;
+  --font-sans: "Inter", system-ui, sans-serif;
+}
+
+@keyframes shake {
+  0%, 100% {
+    transform: translateX(0);
+  }
+  20% {
+    transform: translateX(-8px);
+  }
+  60% {
+    transform: translateX(8px);
+  }
+}
+
+/* Custom base styles for responsive sizing if needed, though Tailwind mostly handles it */
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: var(--font-sans);
+}
